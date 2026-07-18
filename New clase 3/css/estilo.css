@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap');
+
+body{
+    background-color:rgb(255, 202, 149) ;
+    font-family: "Black Ops One", system-ui;
+    margin: 0px;
+}
+
+p{
+   
+    text-align: center;
+    font-size: 24px;
+    color: rgb(98, 59, 155)
+}
+
+.textodistinto{
+    color: black;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: rgb(226, 47, 128)
+}
+
+.card{
+    background-color:rgb(255, 120, 115) ;
+    width: 300px;
+    border-radius: 15px;
+    box-shadow: -14px 14px 18px -4px rgba(0,0,0,0.46);
+-webkit-box-shadow: -14px 14px 18px -4px rgba(0,0,0,0.46);
+-moz-box-shadow: -14px 14px 18px -4px rgba(0,0,0,0.46);
+padding: 10px;
+}
+
+button{
+    margin: 10px;
+    width: 90%;
+    height: 40px;
+    background-color:rgb(226, 207, 189) ;
+    border:rgb(53, 32, 10) 1px solid;
+    border-radius: 10px;
+
+}
+
+.imgperfil{
+    border-radius: 15px;
+}
+
+.mostrarcards{
+    display: flex;
+    justify-content: space-around;
+    margin: 70px;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:rgb(255, 225, 194) ;
+    position: sticky;
+    top: 0px;
+
+}
+
+.enlaces{
+    display: flex;
+    list-style: none;
+    width:450px;
+    justify-content: space-between;
+}
+
+footer{
+    background-color: antiquewhite;
+    height: 200px;
+}
+
+footer p{
+    margin: 0px;
+    text-align: center;
+    padding: 45px;
+}
+
+h2{
+    text-align: center;
+}
+
+.Sobrenosotros{
+    display: flex;
+    padding: 30px;
+    margin: 20px;
+    border-radius: 20px;
+}
+
+.link{
+    text-decoration: none;
+    color: rgb(226, 47, 128);
+}
